@@ -1946,6 +1946,8 @@
       "@kbn/profiling-plugin/*": ["x-pack/solutions/observability/plugins/profiling/*"],
       "@kbn/profiling-utils": ["src/platform/packages/shared/kbn-profiling-utils"],
       "@kbn/profiling-utils/*": ["src/platform/packages/shared/kbn-profiling-utils/*"],
+      "@kbn/project-obvious-plugin": ["x-pack/solutions/security/plugins/project_obvious"],
+      "@kbn/project-obvious-plugin/*": ["x-pack/solutions/security/plugins/project_obvious/*"],
       "@kbn/projects-solutions-groups": ["src/platform/packages/private/kbn-projects-solutions-groups"],
       "@kbn/projects-solutions-groups/*": ["src/platform/packages/private/kbn-projects-solutions-groups/*"],
       "@kbn/query-activity-plugin": ["x-pack/platform/plugins/shared/query_activity"],

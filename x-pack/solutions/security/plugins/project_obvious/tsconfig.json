@@ -1,15 +1,21 @@
 {
-  "extends": "../../tsconfig.json",
+  "extends": "@kbn/tsconfig-base/tsconfig.json",
   "compilerOptions": {
-    "outDir": "./target/types"
+    "outDir": "target/types"
   },
   "include": [
-    "index.ts",
-    "common/**/*.ts",
-    "public/**/*.ts",
-    "public/**/*.tsx",
-    "server/**/*.ts",
-    "../../typings/**/*"
+    "common/**/*",
+    "public/**/*",
+    "server/**/*",
+    "../../../../../typings/**/*"
   ],
-  "exclude": []
+  "kbn_references": [
+    "@kbn/core",
+    "@kbn/i18n",
+    "@kbn/i18n-react",
+    "@kbn/shared-ux-router"
+  ],
+  "exclude": [
+    "target/**/*"
+  ]
 }

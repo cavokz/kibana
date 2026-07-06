@@ -1,0 +1,20 @@
+{
+  "type": "plugin",
+  "id": "@kbn/project-obvious-plugin",
+  "owner": [
+    "@elastic/security-solution"
+  ],
+  "group": "security",
+  "visibility": "private",
+  "description": "Project Obvious Kibana plugin",
+  "plugin": {
+    "id": "projectObvious",
+    "browser": true,
+    "server": true,
+    "requiredPlugins": [],
+    "optionalPlugins": [],
+    "extraPublicDirs": [
+      "common"
+    ]
+  }
+}

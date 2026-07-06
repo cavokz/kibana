@@ -19,7 +19,7 @@ export const ProjectObviousApp = ({ basename, notifications, http }: ProjectObvi
 
   const onClickHandler = () => {
     // Use the core http service to make a response to the server API.
-    http.get('/api/project_obvious/example').then((res) => {
+    http.get<{ time: string }>('/api/project_obvious/example').then((res) => {
       setTimestamp(res.time);
       // Use the core notifications service to display a success message.
       notifications.toasts.addSuccess(

@@ -1,12 +1,6 @@
 {
-  "name": "projectObvious",
-  "version": "0.0.0",
+  "name": "@kbn/project-obvious-plugin",
+  "version": "1.0.0",
   "private": true,
-  "scripts": {
-    "bootstrap": "yarn kbn bootstrap && yarn install",
-    "build": "yarn plugin-helpers build",
-    "dev": "yarn plugin-helpers dev",
-    "plugin-helpers": "node ../../scripts/plugin_helpers",
-    "kbn": "node ../../scripts/kbn"
-  }
+  "license": "Elastic License 2.0"
 }
