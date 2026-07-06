@@ -1,0 +1,7 @@
+{
+  "prefix": "projectObvious",
+  "paths": {
+    "projectObvious": "."
+  },
+  "translations": ["translations/ja-JP.json"]
+}
